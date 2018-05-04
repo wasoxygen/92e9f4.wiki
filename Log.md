@@ -70,3 +70,33 @@ fresh clean start
 
 Pledge #4 from 0xca35b7d915458ef540ade6068dfe2f44e8fa733c
 90909090909 amount
+
+In Remix using **Javascript VM** environment
+
+Creating Fundski_2018 with parameters
+
+uint256 numberOfDays, 
+uint256 _goal, 
+uint8 _bonusPercent, 
+address _destination
+
+3,"10000",25,0x5fCc0Ba549683f3211F933997B68c09B6f92E9F4
+
+added parameterless pledge function
+Creating 
+3,"10000",25,0x5fCc0Ba549683f3211F933997B68c09B6f92E9F4
+
+Pledge() with value 200
+"execution failed"
+
+Pledge(500) with value 500
+"failed"
+
+_sponsor can't pledge_
+
+Pledge() with value 250 from 0x14723a09acff6d2a60dcdf7aa4aff308fddc160c
+"execution succeed"
+
+getTotalPleges()
+250
+
