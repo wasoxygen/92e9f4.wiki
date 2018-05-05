@@ -100,3 +100,11 @@ Pledge() with value 250 from 0x14723a09acff6d2a60dcdf7aa4aff308fddc160c
 getTotalPleges()
 250
 
+balanceOf(0x14723a09acff6d2a60dcdf7aa4aff308fddc160c)
+250
+
+added getDeadline()
+3,"10000",25,0x5fCc0Ba549683f3211F933997B68c09B6f92E9F4
+
+
+
