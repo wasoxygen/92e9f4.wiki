@@ -107,4 +107,8 @@ added getDeadline()
 3,"10000",25,0x5fCc0Ba549683f3211F933997B68c09B6f92E9F4
 
 
+Turned off compiler warnings for "now" (Block timestamp: Semantics maybe unclear)
+
+created new contract, 5 minutes
+added pledges from 4 sources
 
