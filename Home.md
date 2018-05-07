@@ -9,3 +9,7 @@ https://ethereum.stackexchange.com/
 https://etherconverter.online/
 
 https://programtheblockchain.com/posts/2018/05/01/writing-a-dominant-assurance-contract/
+
+[Block Validation Algorithm](https://github.com/ethereum/wiki/blob/c02254611f218f43cbb07517ca8e5d00fd6d6d75/Block-Protocol-2.0.md#block-validation-algorithm)
+
+> Is block.timestamp <= now + 900 and is block.timestamp >= parent.timestamp?
