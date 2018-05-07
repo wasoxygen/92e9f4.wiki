@@ -7,3 +7,5 @@ http://solidity.readthedocs.io/en/v0.4.23/index.html
 https://ethereum.stackexchange.com/
 
 https://etherconverter.online/
+
+https://programtheblockchain.com/posts/2018/05/01/writing-a-dominant-assurance-contract/
