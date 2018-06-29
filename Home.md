@@ -15,3 +15,5 @@ https://programtheblockchain.com/posts/2018/05/01/writing-a-dominant-assurance-c
 > Is block.timestamp <= now + 900 and is block.timestamp >= parent.timestamp?
 
 [I'm not understanding why dominant assurance contracts are so special](https://forum.ethereum.org/discussion/747/im-not-understanding-why-dominant-assurance-contracts-are-so-special)
+
+[common patterns](https://solidity.readthedocs.io/en/v0.4.24/common-patterns.html)
